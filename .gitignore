@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+build/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userprefs
+*.VC.db
+TestResults/
+*.log
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+
+# C++ intermediate files
+*.ilk
+*.pdb
+*.ipch
+*.obj
+*.exe
+*.dll
+*.lib
+*.app
+*.out
+
+# Others
+*.cache
+*.class
+*.pyc
+.DS_Store
+Thumbs.db
